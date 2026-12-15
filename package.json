@@ -1,0 +1,30 @@
+{
+  "name": "myntra-playwright-automation",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright TypeScript automation suite for Myntra (Search, PLP, Filters, Sort, PDP, Cart & Auth Flow) with comprehensive headed visual highlighting",
+  "private": true,
+  "scripts": {
+    "test": "PLAYWRIGHT_HTML_OPEN=never playwright test",
+    "test:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test --headed",
+    "test:tc01": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-01-search-filter-sort-add-to-bag.spec.ts",
+    "test:tc01:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-01-search-filter-sort-add-to-bag.spec.ts --headed",
+    "test:tc01:repeat": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-01-search-filter-sort-add-to-bag.spec.ts --headed --repeat-each=2",
+    "test:tc02": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-02-manage-items-in-bag.spec.ts",
+    "test:tc02:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-02-manage-items-in-bag.spec.ts --headed",
+    "test:tc02:repeat": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-02-manage-items-in-bag.spec.ts --headed --repeat-each=2",
+    "test:tc03": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-03-menu-filters-pagination.spec.ts",
+    "test:tc03:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-03-menu-filters-pagination.spec.ts --headed",
+    "test:tc03:repeat": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-03-menu-filters-pagination.spec.ts --headed --repeat-each=2",
+    "test:tc04": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-04-pdp-features-more-colors.spec.ts",
+    "test:tc04:headed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-04-pdp-features-more-colors.spec.ts --headed",
+    "test:tc04:repeat": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/ui-testing/shopping-journey/tc-04-pdp-features-more-colors.spec.ts --headed --repeat-each=2",
+    "test:seed": "PLAYWRIGHT_HTML_OPEN=never playwright test tests/seed.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0-alpha-2026-11-18",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.2"
+  }
+}
